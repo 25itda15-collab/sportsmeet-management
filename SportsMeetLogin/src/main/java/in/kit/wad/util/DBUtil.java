@@ -10,9 +10,9 @@ public class DBUtil {
     private static final String URL =
         "jdbc:mysql://localhost:3306/sports_meet";
 
-    private static final String USER = "root";
+    private static final String USER = "your-username";
 
-    private static final String PASSWORD = "1234";
+    private static final String PASSWORD = "your-password";
 
     public static Connection getConnection() throws SQLException {
 
